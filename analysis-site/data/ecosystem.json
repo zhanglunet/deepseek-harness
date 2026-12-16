@@ -1,17 +1,24 @@
 {
-  "generatedAt": "2026-12-15T21:09:57.156Z",
+  "generatedAt": "2026-12-16T21:08:22.798Z",
   "upstream": {
     "name": "deepseek-ai/deepseek-harness",
     "url": "https://github.com/deepseek-ai/deepseek-harness",
     "description": "DeepSeek Harness: Everything is a Plugin.",
-    "stars": 295559,
-    "forks": 37176,
+    "stars": 296048,
+    "forks": 37253,
     "openIssues": 0,
-    "pushedAt": "2026-12-14T08:37:38Z",
+    "pushedAt": "2026-12-16T08:21:56Z",
     "license": "MIT",
-    "version": "0.3.0-rc.2"
+    "version": "0.3.0-rc.3"
   },
   "releases": [
+    {
+      "tag": "dsh-v0.3.0-rc.3",
+      "name": "v0.3.0-rc.3",
+      "publishedAt": "2026-12-16T08:22:41Z",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3",
+      "prerelease": true
+    },
     {
       "tag": "dsh-v0.3.0-rc.2",
       "name": "v0.3.0-rc.2",
@@ -39,137 +46,130 @@
       "publishedAt": "2026-12-05T14:16:33Z",
       "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4",
       "prerelease": true
-    },
-    {
-      "tag": "dsh-v0.2.3-alpha.3",
-      "name": "v0.2.3-alpha.3",
-      "publishedAt": "2026-11-28T12:36:49Z",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3",
-      "prerelease": true
     }
   ],
   "tags": [],
   "commits": [
     {
-      "sha": "5cbf6b8",
-      "message": "Merge pull request #10513 from deepseek-harness/worktree-sync-release-dsh-0.3.0-0.3.0-rc.2-to-master",
-      "date": "2026-12-14T07:48:01Z",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/commit/5cbf6b8d614020bb10f4c1343b0f26c61a40767f"
+      "sha": "d87fa15",
+      "message": "Merge pull request #10654 from deepseek-harness/worktree-sync-release-dsh-0.3.0-0.3.0-rc.3-to-master",
+      "date": "2026-12-16T07:47:33Z",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/commit/d87fa15ef2c744cab21b4684eb7bd3d882c36a39"
     },
     {
-      "sha": "1ae00a6",
-      "message": "Merge pull request #10399 from deepseek-harness/worktree/pi-ai-1-10-0",
-      "date": "2026-12-14T07:44:25Z",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/commit/1ae00a60b3aba5a0f2cd3d3745581cbd27103fa3"
+      "sha": "a42b6d8",
+      "message": "chore(release): sync release/dsh-0.3.0 0.3.0-rc.3 to master",
+      "date": "2026-12-16T07:37:19Z",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/commit/a42b6d8fce1524095b69fdc90bb3ffad0701294f"
     },
     {
-      "sha": "415d6fd",
-      "message": "chore(release): sync release/dsh-0.3.0 0.3.0-rc.2 to master",
-      "date": "2026-12-14T07:27:03Z",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/commit/415d6fdfea02b64bf51d8eff9b1b97606ed01c8c"
+      "sha": "8ff52a1",
+      "message": "Merge pull request #10323 from deepseek-harness/feat/linux-dsh-command",
+      "date": "2026-12-16T07:25:18Z",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/commit/8ff52a1ffb47243851f84502865acc38d94d2e94"
     },
     {
-      "sha": "3ccebaa",
-      "message": "feat(llm-pi-ai): upgrade the adapter and OAR runtime to pi-ai 1.10.0",
-      "date": "2026-12-13T05:13:56Z",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/commit/3ccebaa518f7404fcf5c6ad80921b4445387e961"
+      "sha": "181d685",
+      "message": "Merge pull request #10635 from deepseek-harness/fix/app-cast-macos-parent",
+      "date": "2026-12-16T06:24:43Z",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/commit/181d6850adc0aee018af2e4d66def7f42f23e3be"
     },
     {
-      "sha": "2fd1592",
-      "message": "Merge pull request #10510 from deepseek-harness/feat/connectors-import-hide-imported",
-      "date": "2026-12-14T07:22:42Z",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/commit/2fd159206a8750d768e648300234737a95dd0ffb"
+      "sha": "3f68b58",
+      "message": "fix(desktop): isolate AppImage mounts and handle launcher moves and registration errors",
+      "date": "2026-12-16T06:12:13Z",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/commit/3f68b580dd0cc0446f2ec805396773d8015084b5"
     },
     {
-      "sha": "3c8592f",
-      "message": "Merge pull request #10504 from deepseek-harness/fix/cua-windows-toggle-mouse-up",
-      "date": "2026-12-14T07:17:45Z",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/commit/3c8592f5417a5cb74e52832ac656260f3a3b58ee"
+      "sha": "ef7b2f4",
+      "message": "fix(app-cast): hide windows with a live ancestor in either macOS hierarchy",
+      "date": "2026-12-16T05:51:37Z",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/commit/ef7b2f417bc60732baa90feea4a8578cc1afecd2"
     },
     {
-      "sha": "c20ae92",
-      "message": "Merge pull request #10500 from deepseek-harness/fix/session-panel-expand-budget",
-      "date": "2026-12-14T07:14:06Z",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/commit/c20ae92ff01886548fb991af87cfd836d2ca241d"
+      "sha": "e5327f9",
+      "message": "Merge pull request #10100 from deepseek-harness/feat/standard-progress-updates",
+      "date": "2026-12-16T05:10:01Z",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/commit/e5327f90c57fbe20f024761d3cceabab3a7ef943"
     },
     {
-      "sha": "f83d338",
-      "message": "docs(client-ui-connectors): state when the MCP import leaves a server out and whose name a tag names",
-      "date": "2026-12-14T06:56:12Z",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/commit/f83d33857042e8b54bfa46af9e39d1c035714481"
+      "sha": "4ed4fe5",
+      "message": "feat(context): share brief progress during multi-step tool work",
+      "date": "2026-12-08T07:45:53Z",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/commit/4ed4fe5b487a51dd168529f8b611c230fffb59af"
     }
   ],
   "plugins": {
     "topic": "dsh-plugin",
-    "total": 39518,
+    "total": 39880,
     "top": [
       {
         "name": "morluto/rea",
         "url": "https://github.com/morluto/rea",
-        "stars": 500461,
+        "stars": 501704,
         "language": "TypeScript",
         "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-        "pushedAt": "2026-12-15T21:09:49Z",
+        "pushedAt": "2026-12-16T21:07:47Z",
         "createdAt": "2026-04-14T00:51:32Z"
       },
       {
         "name": "nexu-io/open-design",
         "url": "https://github.com/nexu-io/open-design",
-        "stars": 112348,
+        "stars": 112476,
         "language": "TypeScript",
         "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange fe",
-        "pushedAt": "2026-12-15T18:05:23Z",
+        "pushedAt": "2026-12-16T18:04:46Z",
         "createdAt": "2026-04-28T04:25:20Z"
       },
       {
         "name": "tt-a1i/archify",
         "url": "https://github.com/tt-a1i/archify",
-        "stars": 110877,
+        "stars": 111436,
         "language": "JavaScript",
         "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-        "pushedAt": "2026-12-15T17:48:23Z",
+        "pushedAt": "2026-12-16T20:57:37Z",
         "createdAt": "2026-04-15T05:27:37Z"
       },
       {
         "name": "Ebony-Vinyl/dsh-our-free-model",
         "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-        "stars": 98690,
+        "stars": 99022,
         "language": "JavaScript",
         "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash",
-        "pushedAt": "2026-12-15T16:21:38Z",
+        "pushedAt": "2026-12-16T11:34:43Z",
         "createdAt": "2026-09-24T16:17:19Z"
       },
       {
         "name": "mvanhorn/last30days-skill",
         "url": "https://github.com/mvanhorn/last30days-skill",
-        "stars": 84740,
+        "stars": 85051,
         "language": "Python",
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-        "pushedAt": "2026-12-15T10:56:12Z",
+        "pushedAt": "2026-12-16T06:26:29Z",
         "createdAt": "2026-01-23T20:37:37Z"
       },
       {
         "name": "tw93/Mole",
         "url": "https://github.com/tw93/Mole",
-        "stars": 78208,
+        "stars": 78281,
         "language": "Shell",
         "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
-        "pushedAt": "2026-12-15T16:25:03Z",
+        "pushedAt": "2026-12-16T21:02:52Z",
         "createdAt": "2025-09-23T06:38:40Z"
       },
       {
         "name": "ccch1mneyyy/dsh-Go",
         "url": "https://github.com/ccch1mneyyy/dsh-Go",
-        "stars": 56629,
+        "stars": 59203,
         "language": "Dart",
         "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-        "pushedAt": "2026-12-15T20:49:56Z",
+        "pushedAt": "2026-12-16T14:15:51Z",
         "createdAt": "2026-10-25T08:09:52Z"
       },
       {
         "name": "reactive-resume/reactive-resume",
         "url": "https://github.com/reactive-resume/reactive-resume",
-        "stars": 46635,
+        "stars": 46663,
         "language": "TypeScript",
         "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
         "pushedAt": "2026-12-13T00:46:49Z",
@@ -178,16 +178,16 @@
       {
         "name": "volcengine/OpenViking",
         "url": "https://github.com/volcengine/OpenViking",
-        "stars": 43700,
+        "stars": 43746,
         "language": "Python",
         "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
-        "pushedAt": "2026-12-15T17:36:34Z",
+        "pushedAt": "2026-12-16T15:23:36Z",
         "createdAt": "2026-01-05T07:11:17Z"
       },
       {
         "name": "alchaincyf/nuwa-skill",
         "url": "https://github.com/alchaincyf/nuwa-skill",
-        "stars": 40520,
+        "stars": 40597,
         "language": "Python",
         "description": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
         "pushedAt": "2026-12-10T21:48:40Z",
@@ -196,40 +196,31 @@
       {
         "name": "Tencent/WeKnora",
         "url": "https://github.com/Tencent/WeKnora",
-        "stars": 39527,
+        "stars": 39573,
         "language": "Go",
         "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
-        "pushedAt": "2026-12-14T12:22:24Z",
+        "pushedAt": "2026-12-16T12:22:47Z",
         "createdAt": "2025-07-22T08:01:23Z"
       },
       {
         "name": "anywhere-labs/dsh-desktop",
         "url": "https://github.com/anywhere-labs/dsh-desktop",
-        "stars": 37785,
+        "stars": 37830,
         "language": "TypeScript",
         "description": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。",
-        "pushedAt": "2026-12-15T18:34:00Z",
+        "pushedAt": "2026-12-16T16:45:00Z",
         "createdAt": "2026-08-13T16:30:50Z"
       }
     ],
     "recentlyActive": [
       {
-        "name": "QivLabs/deepseek-harness-workflow-kit",
-        "url": "https://github.com/QivLabs/deepseek-harness-workflow-kit",
-        "stars": 0,
-        "language": "JavaScript",
-        "description": "Undo one file. Keep the fix. An unofficial toolkit for DeepSeek Harness with selective undo, task continuity, and verification reminders. Try the offline demo without an API key.",
-        "pushedAt": "2026-12-15T21:09:09Z",
-        "createdAt": "2026-12-15T20:27:50Z"
-      },
-      {
-        "name": "xiajiajun516/dsh-config-manager",
-        "url": "https://github.com/xiajiajun516/dsh-config-manager",
-        "stars": 448,
+        "name": "morluto/rea",
+        "url": "https://github.com/morluto/rea",
+        "stars": 501704,
         "language": "TypeScript",
-        "description": "DeepSeek Harness (DSH) backup & restore plugin — export, import, migrate and sync your complete DSH configuration, plugins, MCP servers, skills and workspace. One-click migration to another machine.",
-        "pushedAt": "2026-12-15T21:08:00Z",
-        "createdAt": "2026-08-14T17:42:12Z"
+        "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+        "pushedAt": "2026-12-16T21:07:47Z",
+        "createdAt": "2026-04-14T00:51:32Z"
       },
       {
         "name": "hanhan9999999999999999999/dsh-macro-memory",
@@ -237,71 +228,80 @@
         "stars": 4,
         "language": "JavaScript",
         "description": "dsh-macro-memory：DSH 与任意 MCP agent 共用的本地长期记忆系统。七层 SQLite 主库、按需召回、项目画像、星图与蓝图面板；9 个 memory_* 工具 + 一段最小常驻注入。npm: dsh-macro-memory",
-        "pushedAt": "2026-12-15T21:07:27Z",
+        "pushedAt": "2026-12-16T21:04:23Z",
         "createdAt": "2026-11-19T14:41:09Z"
       },
       {
-        "name": "morluto/rea",
-        "url": "https://github.com/morluto/rea",
-        "stars": 500461,
+        "name": "dan4ad/dsh-sculta",
+        "url": "https://github.com/dan4ad/dsh-sculta",
+        "stars": 1,
+        "language": "JavaScript",
+        "description": "Sculta 3D modeling and viewer for DeepSeek Harness: sculta-mcp tools, bundled sculta skill, and an interactive GLB viewer in the right sidebar.",
+        "pushedAt": "2026-12-16T21:03:14Z",
+        "createdAt": "2026-12-16T21:00:07Z"
+      },
+      {
+        "name": "tw93/Mole",
+        "url": "https://github.com/tw93/Mole",
+        "stars": 78281,
+        "language": "Shell",
+        "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
+        "pushedAt": "2026-12-16T21:02:52Z",
+        "createdAt": "2025-09-23T06:38:40Z"
+      },
+      {
+        "name": "wjj865-code/dsh-orchestrator",
+        "url": "https://github.com/wjj865-code/dsh-orchestrator",
+        "stars": 19,
         "language": "TypeScript",
-        "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-        "pushedAt": "2026-12-15T21:09:49Z",
-        "createdAt": "2026-04-14T00:51:32Z"
+        "description": "DSH 协调插件：主会话拆任务、派子会话、看回报、管台账",
+        "pushedAt": "2026-12-16T20:59:12Z",
+        "createdAt": "2026-11-14T05:30:23Z"
       },
       {
-        "name": "lixynhay/dsh-plusvibeapi",
-        "url": "https://github.com/lixynhay/dsh-plusvibeapi",
-        "stars": 0,
-        "language": "JavaScript",
-        "description": "Unofficial PlusVibeAPI integration for DeepSeek Harness: model tools, web providers and settings dashboard.",
-        "pushedAt": "2026-12-15T21:03:52Z",
-        "createdAt": "2026-12-15T20:00:44Z"
-      },
-      {
-        "name": "kunanaxp/dsh-tokenspeed-a",
-        "url": "https://github.com/kunanaxp/dsh-tokenspeed-a",
-        "stars": 0,
-        "language": "JavaScript",
-        "description": "Exact output speed (tok/s) for the DeepSeek Harness composer dock: current step or turn, with token/decode/TTFT step history.",
-        "pushedAt": "2026-12-15T21:02:51Z",
-        "createdAt": "2026-12-14T20:25:30Z"
-      },
-      {
-        "name": "xiaobaifly7/dsh-codex-conductor",
-        "url": "https://github.com/xiaobaifly7/dsh-codex-conductor",
-        "stars": 0,
-        "language": "JavaScript",
-        "description": "DeepSeek Harness plugin: hand coding tasks to Codex CLI in WSL with acceptance criteria and per-criterion reports; keep the agent to planning and read-only verification.",
-        "pushedAt": "2026-12-15T21:01:16Z",
-        "createdAt": "2026-11-06T08:45:28Z"
-      },
-      {
-        "name": "rohitg00/agentmemory",
-        "url": "https://github.com/rohitg00/agentmemory",
-        "stars": 30944,
+        "name": "strukto-ai/mirage",
+        "url": "https://github.com/strukto-ai/mirage",
+        "stars": 4050,
         "language": "TypeScript",
-        "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
-        "pushedAt": "2026-12-15T21:00:33Z",
-        "createdAt": "2026-02-25T07:32:52Z"
+        "description": "A virtual terminal and virtual filesystem for AI agents. Mount S3, Google Drive, Slack, Gmail, GitHub and databases as files and run bash over them, in Python or TypeScript.",
+        "pushedAt": "2026-12-16T20:57:51Z",
+        "createdAt": "2026-05-06T17:00:48Z"
       },
       {
-        "name": "kizaki-R/OpenCode-Next-for-DSH",
-        "url": "https://github.com/kizaki-R/OpenCode-Next-for-DSH",
-        "stars": 0,
+        "name": "tt-a1i/archify",
+        "url": "https://github.com/tt-a1i/archify",
+        "stars": 111436,
         "language": "JavaScript",
-        "description": "OpenCode-Next: Native OpenCode OAuth & OpenCode Go provider for DeepSeek Harness (DSH)",
-        "pushedAt": "2026-12-15T20:59:02Z",
-        "createdAt": "2026-11-23T21:21:13Z"
+        "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+        "pushedAt": "2026-12-16T20:57:37Z",
+        "createdAt": "2026-04-15T05:27:37Z"
       },
       {
-        "name": "AiranFS/dsh-design-reference",
-        "url": "https://github.com/AiranFS/dsh-design-reference",
+        "name": "NamesMT/dsh-home-hosted",
+        "url": "https://github.com/NamesMT/dsh-home-hosted",
+        "stars": 2,
+        "language": "TypeScript",
+        "description": "DeepSeek Harness (dsh) plugin for home-hosted: your agents create, start and repair this machine's servers, and a fresh session from any agent finds the same ones running.",
+        "pushedAt": "2026-12-16T20:54:57Z",
+        "createdAt": "2026-09-25T21:16:54Z"
+      },
+      {
+        "name": "vb2250158/dsh-rabiroute-agent",
+        "url": "https://github.com/vb2250158/dsh-rabiroute-agent",
         "stars": 0,
         "language": "JavaScript",
-        "description": "Offline design reference gallery for DeepSeek Harness. Search by brand, color or style, copy design tokens as JSON, and read DESIGN.md sections on demand. Multilingual UI and optional project preferences.",
-        "pushedAt": "2026-12-15T20:53:51Z",
-        "createdAt": "2026-12-15T17:16:07Z"
+        "description": "Open-source DSH plugin: dsh-rabiroute-agent",
+        "pushedAt": "2026-12-16T20:42:49Z",
+        "createdAt": "2026-08-27T13:16:49Z"
+      },
+      {
+        "name": "ae-Karina-aespa/dsh-tool-optimizer",
+        "url": "https://github.com/ae-Karina-aespa/dsh-tool-optimizer",
+        "stars": 0,
+        "language": "JavaScript",
+        "description": "DeepSeek Harness 工具调用 Token 优化器 + 令牌审计分析报告",
+        "pushedAt": "2026-12-16T20:42:20Z",
+        "createdAt": "2026-12-16T18:46:55Z"
       }
     ]
   }
